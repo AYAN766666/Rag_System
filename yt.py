@@ -2,10 +2,10 @@ import cohere
 from qdrant_client import QdrantClient
 
 # Initialize Cohere client
-cohere_client = cohere.Client("LZPDz2PDJPDVRuvAs3VkISJznUdgbL4mDrzPgPgT")
+cohere_client = YOUR_VALUE_HERE
 
 # Connect to Qdrant
-qdrant = QdrantClient(
+qdrant = YOUR_VALUE_HERE
     url="https://91a64b91-1f8d-4ae0-aef2-73ea66296820.europe-west3-0.gcp.cloud.qdrant.io:6333", 
     api_key="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.mqyZzGZWIq9CUcjTjDUsyQiXIQ2MAEv7CxO0VZP6WD4"
 )
